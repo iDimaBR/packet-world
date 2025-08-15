@@ -1,0 +1,5 @@
+name: PacketWorld
+version: '${project.version}'
+main: com.github.idimabr.PacketWorld
+api-version: '1.20'
+depend: [packetevents]
